@@ -1,0 +1,18 @@
+{
+  "name": "林振罡的每日乐章",
+  "short_name": "每日乐章",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090a0e",
+  "theme_color": "#090a0e",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./daily-record.png",
+      "type": "image/png",
+      "sizes": "180x180"
+    }
+  ]
+}
