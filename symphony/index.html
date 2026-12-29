@@ -93,7 +93,52 @@ nav .galleryLink{color:var(--gold);display:inline-flex;align-items:center;gap:7p
 @media(max-width:800px){nav{gap:13px}.galleryLink svg{display:none}#gallery:not([hidden]){--size:min(67vw,clamp(155px,calc(67svh - 235px),37svh),370px)}.gtop{padding:9px 0}.gtop a,.gtop button{min-width:72px;font-size:13px}.gtop strong{font-size:16px}.gmeta div{font-size:14px}.gmeta em{font-size:15px}.gbtns>*{padding:10px 18px}#rack{margin:14px 0 10px}.gmeta h2{font-size:clamp(24px,6.8vw,31px)}.gbottom{margin-top:24px;gap:16px}}
 @media(max-width:360px){header nav a:last-child{display:none}.gbtns>*{padding:10px 13px}.logo strong{letter-spacing:0}}
 @media(prefers-reduced-motion:reduce){#gallery *{transition:none!important}}
-@media(max-height:680px){.gtop{padding:4px 0}#edition{padding-top:10px}#rack{margin:5px 0}.gbottom{margin-top:10px}.gmeta div{margin:7px 0}.gbtns{margin-top:4px}.gmeta h2{margin:4px 0}#gallery:not([hidden]){padding-bottom:max(6px,env(safe-area-inset-bottom))}}</style>
+@media(max-height:680px){.gtop{padding:4px 0}#edition{padding-top:10px}#rack{margin:5px 0}.gbottom{margin-top:10px}.gmeta div{margin:7px 0}.gbtns{margin-top:4px}.gmeta h2{margin:4px 0}#gallery:not([hidden]){padding-bottom:max(6px,env(safe-area-inset-bottom))}}
+#gallery:not([hidden]){--size:min(59vw,clamp(170px,calc(62svh - 247px),420px));--tile:clamp(85px,13svh,150px);padding-bottom:max(14px,env(safe-area-inset-bottom));background:#101012}
+#gallery .haze{filter:blur(55px) saturate(1.85);transition:opacity 2s ease;top:-18%;height:105%}
+#gallery:before{background:linear-gradient(180deg,#08080a60,transparent 20%,#0c0c1055 48%,#101012 88%),radial-gradient(ellipse at 50% 28%,transparent 15%,#090a09a8 88%)}
+.gtop{border:0;padding:8px 0}
+.gtop strong{font-size:16px;font-weight:bold;letter-spacing:2px}
+.gtop a,.gtop button{font-size:13px}
+#edition{display:none}
+#rack{margin:auto 0 0;height:calc(var(--size)*1.19)}
+#rack button{border-radius:9px;transition:transform 1.55s cubic-bezier(.22,.72,.16,1),filter 1.5s,opacity 1s}
+#rack .jump{transition:none}
+#rack img{-webkit-box-reflect:below 5px linear-gradient(transparent 88%,#0002)}
+#rack .manual{transition-duration:.65s}
+.gmeta h2{margin:5px 0 0;font-size:clamp(24px,3.8svh,38px);letter-spacing:.02em;font-weight:bold}
+.gmeta small{letter-spacing:1.6px;color:#fff9}
+.gmeta em{font-size:15px}
+.gmeta div{margin:6px 0 9px;font-size:14px}
+.gbtns{margin:4px auto 0}
+.gbtns>*{background:#ffffff18;border:none!important;color:white;backdrop-filter:blur(16px);font-size:14px;padding:11px 23px}
+.gbtns .listen{background:#fffaf2;color:#141416}
+.gbtns>*:hover{background:#e2c692;color:#171717}
+.gbottom{margin:10px 0 auto;gap:10px}
+.gbottom button{border:0;height:42px;width:44px}
+.gbottom span{font:12px Georgia;letter-spacing:1px;color:#faf5e4b0}
+.gbottom i{width:clamp(92px,24vw,175px);background:#ffffff35;height:3px;border-radius:8px}
+.gbottom b{background:#fff;border-radius:inherit}
+#rail{width:100%;margin-top:10px;overflow:hidden;touch-action:pan-y pinch-zoom;user-select:none;cursor:grab;mask-image:linear-gradient(90deg,transparent,#000 6% 94%,transparent)}
+#rail:active{cursor:grabbing}
+#film{display:flex;width:max-content;will-change:transform;gap:12px;padding:6px 0}
+#film button{width:var(--tile);flex:none;transition:transform .35s,opacity .35s;opacity:.76;border-radius:7px}
+#film img{border-radius:inherit;pointer-events:none}
+#film button.active{opacity:1;outline:1px solid #fffb;outline-offset:3px}
+#film button:hover{opacity:1;transform:translateY(-4px)}
+@media(max-width:800px){
+ #gallery:not([hidden]){--size:min(65vw,clamp(156px,calc(64svh - 268px),330px));--tile:clamp(72px,11.5svh,102px)}
+ .gtop{padding:6px 0}.gbtns>*{padding:11px 18px}.gbottom{margin-top:9px}
+ #film{gap:10px}#rail{margin-top:6px}.gmeta h2{font-size:clamp(23px,6.5vw,32px)}
+}
+@media(max-height:700px){
+ .gtop{padding:0}#gallery:not([hidden]){padding-bottom:5px;--tile:66px}
+ .gmeta em{display:none}.gmeta div{font-size:12px;margin:5px auto}.gbottom{margin-top:1px}
+ .gbtns>*{font-size:13px;padding:9px 15px}.gmeta h2{margin:0}.gmeta small{font-size:11px}
+ #rail{margin-top:0}
+}
+@media(prefers-reduced-motion:reduce){#gallery #rack button,#gallery .haze{transition:none}}
+</style>
 <header id="top"><a class="logo" href="#top"><i></i><strong>林振罡的每日乐章</strong><small>DAILY CLASSICS</small></a><nav><a href="#top">最新推荐</a><a class="galleryLink" href="#gallery"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M6 5h12v14H6zM3 7v10M21 7v10"/></svg>封面长廊</a><a href="#archive">唱片档案 ↓</a></nav></header>
 <main><div class="tabs" role="group" aria-label="推荐时段"><button data-slot="all" aria-pressed="true"><small>ALL</small>全部</button><button data-slot="piano" aria-pressed="false"><small>08:00</small>晨间钢琴</button><button data-slot="chamber" aria-pressed="false"><small>14:00</small>午后室内乐</button><button data-slot="symphony" aria-pressed="false"><small>19:00</small>夜晚交响曲</button></div><div id="empty" role="status"></div><section id="feature">正在打开唱片档案…</section><section id="archive"><div class="row"><h2>唱片档案<small id="count"></small></h2><input type="search" id="q" aria-label="搜索唱片" placeholder="搜索作品、作曲家或演奏者"></div><div id="grid"></div></section></main>
 <footer><span>林振罡的每日乐章　·　每日三荐</span><a href="#top">回到顶部 ↑</a></footer>
@@ -105,7 +150,7 @@ nav .galleryLink{color:var(--gold);display:inline-flex;align-items:center;gap:7p
 <div class="gmeta" aria-live="polite"></div>
 <div class="gbtns"></div>
 <div class="gbottom"><button id="prev" aria-label="上一张"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span><output id="position"></output><i><b id="progress"></b></i><output id="total"></output></span><button id="next" aria-label="下一张"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
-</section><dialog id="detail"><button id="close" aria-label="关闭">×</button><article></article></dialog>
+<div id="rail" aria-label="滚动唱片带"><div id="film"></div></div></section><dialog id="detail"><button id="close" aria-label="关闭">×</button><article></article></dialog>
 <script>
 const $=s=>document.querySelector(s),dlg=$('dialog'),q=$('#q'),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 let albums=[],slot='all',selected=[]
@@ -123,7 +168,50 @@ function show(a){$('article').innerHTML='<div class="row">'+cover(a)+'<div><smal
 const gallery=$('#gallery'),rack=$('#rack'),cycle=$('#cycle'),reduced=matchMedia('(prefers-reduced-motion: reduce)')
 let current=0,auto=!reduced.matches,timer,layer=0
 const pad=n=>String(n).padStart(2,'0')
+
+const film=$('#film'),rail=$('#rail')
+let roll,drag,hold=0,period=0,skip=0
+function syncRoll(){
+ if(!roll)return
+ if(auto&&!gallery.hidden&&!document.hidden&&!dlg.open&&!drag)roll.play()
+ else roll.pause()
+}
+function mountRoll(){
+ if(gallery.hidden)return
+ let n=Math.min(32,albums.length),list=albums.slice(0,n)
+ let copies=Math.max(2,Math.ceil(innerWidth/(n*70))+2)
+ const items=list.map((a,i)=>'<button data-pick="'+i+'" aria-label="查看 '+a.composer+' '+a.title+'">'+cover(a)+'</button>').join('')
+ film.innerHTML=items.repeat(copies)
+ period=film.children[n].offsetLeft-film.children[0].offsetLeft
+ if(roll)roll.cancel()
+ roll=film.animate([{transform:'translate3d(0,0,0)'},{transform:'translate3d(-'+period+'px,0,0)'}],{duration:period*37,iterations:Infinity,easing:'linear'})
+ syncRoll()
+ for(let b of film.children){b.tabIndex=-1;b.classList.toggle('active',+b.dataset.pick===current)}
+}
+window.addEventListener('resize',()=>{if(!gallery.hidden)mountRoll()})
+rail.onpointerdown=e=>{
+ if(!e.isPrimary||!roll)return
+ drag=e.clientX;hold=roll.currentTime;pause();e.target.setPointerCapture(e.pointerId)
+}
+rail.onpointermove=e=>{
+ if(drag==null||!roll)return
+ const duration=period*37
+ roll.currentTime=((hold+(drag-e.clientX)*37)%duration+duration)%duration
+}
+rail.onpointerup=e=>{
+ if(drag!=null&&Math.abs(drag-e.clientX)>8)skip=Date.now()+350
+ drag=null
+}
+rail.onpointercancel=()=>drag=null
+rail.onclick=e=>{
+ let b=e.target.closest('[data-pick]')
+ if(!b||Date.now()<skip)return
+ let diff=+b.dataset.pick-current
+ if(diff)move(diff)
+ else openNote()
+}
 function schedule(){
+ syncRoll()
  clearInterval(timer)
  cycle.innerHTML=(auto?'Ⅱ　暂停':'▷　轮播')
  cycle.setAttribute('aria-label',auto?'暂停轮播':'开始轮播')
@@ -152,17 +240,19 @@ function paint(){
   b.style.filter='brightness('+[1,.55,.35,.2,.1][dist]+')'
   b.style.opacity=dist>=4?0:1
   b.style.pointerEvents=dist>=4?'none':'auto'
-  b.getBoundingClientRect();b.classList.remove('jump')
+  b.getBoundingClientRect();b.classList.remove('jump');b.classList.toggle('manual',!auto)
  }
  for(let b of [...rack.children])if(!visible.has(+b.dataset.idx))b.remove()
  const haze=gallery.querySelectorAll('.haze')
  haze[layer].style.opacity=0;layer=1-layer
- let img=haze[layer];img.src=rack.querySelector('[data-delta="0"] img').src;img.style.opacity=.58
+ let img=haze[layer];img.src=rack.querySelector('[data-delta="0"] img').src;img.style.opacity=.89
  $('#position').textContent=pad(current+1);$('#total').textContent=pad(n)
  $('#progress').style.width=(current+1)*100/n+'%'
  $('.gmeta').innerHTML='<small>'+a.composer+'　·　'+a.date.replaceAll('-','.')+'</small><h2>'+a.title+'</h2><em>'+a.work+'</em><div>'+a.conductor+'　·　'+a.orchestra+'</div>'
  $('.gbtns').innerHTML=play(a)+'<button id="readCurrent">阅读导听 ↗</button>'
  $('#readCurrent').onclick=openNote
+ for(let b of film.children)b.classList.toggle('active',+b.dataset.pick===current)
+ if(!reduced.matches)$('.gmeta').animate([{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'translateY(0)'}],{duration:auto?950:430,easing:'ease-out'})
 }
 function move(d,manual=true){
  if(manual)pause()
@@ -172,7 +262,7 @@ function openNote(){pause();show(albums[current])}
 function changeView(){
  let active=location.hash==='#gallery'
  document.body.classList.toggle('galleryMode',active);gallery.hidden=!active
- if(active){paint();window.scrollTo(0,0)}
+ if(active){mountRoll();paint();window.scrollTo(0,0)}
  schedule()
 }
 $('#next').onclick=()=>move(1);$('#prev').onclick=()=>move(-1)
