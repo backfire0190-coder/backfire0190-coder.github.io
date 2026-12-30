@@ -81,25 +81,13 @@ dialog h2{font-size:18px}dialog .listen{width:100%}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 .gbtns,.actions,.picks{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.gbtns button,.actions button,.picks button,.picks .listen,.actions .listen,.gbtns .listen{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:0;width:auto;padding:0 16px;border-radius:12px;background:#ffffff19;font-size:14px;font-weight:550;white-space:nowrap}
+.gbtns button,.actions button,.picks .listen,.actions .listen,.gbtns .listen{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:0;width:auto;padding:0 16px;border-radius:12px;background:#ffffff19;font-size:14px;font-weight:550;white-space:nowrap}
 .gbtns .listen,.actions .listen,.picks .listen{background:#fff;color:#111}
-#player{position:fixed;right:20px;bottom:20px;width:min(400px,94vw);z-index:200;background:#18191ff7;border:1px solid #ffffff1c;border-radius:20px;box-shadow:0 16px 64px #0009;overflow:hidden;padding:0 12px}
-#player .toolbar,#player .links{display:flex;align-items:center;gap:12px}
-#player .toolbar button{height:52px;min-width:36px}
-#player .toolbar #fold{display:flex;align-items:center;gap:10px;flex:1;text-align:left;overflow:hidden}
-#fold img{width:34px;height:34px;border-radius:6px}
-#fold span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;font-size:14px}
-#fold small{white-space:nowrap}
-#stopMusic{font-size:23px}
-#player iframe{display:block;width:100%;height:clamp(180px,calc(85dvh - 165px),450px);border:0;border-radius:12px;background:#23242a}
-#player .links{justify-content:space-between;font-size:14px;padding:12px 3px 8px}
-#player p{font-size:12px;color:#bdbdc7;margin:0 3px 12px;line-height:1.6}
-#player.folded #inside{position:absolute;visibility:hidden;pointer-events:none}
-body:has(#player:not([hidden])){padding-bottom:88px}
+
 @media(max-width:800px){
  .gbtns,.actions,.picks{gap:7px}
- .gbtns button,.actions button,.picks button,.picks .listen,.actions .listen,.gbtns .listen{padding:0 clamp(7px,2.6vw,15px);font-size:13px;flex:none}
- #player{right:3vw;bottom:max(10px,env(safe-area-inset-bottom))}
+ .gbtns button,.actions button,.picks .listen,.actions .listen,.gbtns .listen{padding:0 clamp(7px,2.6vw,15px);font-size:13px;flex:none}
+
 }
 </style>
 <section id="gallery" aria-label="封面长廊">
@@ -113,9 +101,7 @@ body:has(#player:not([hidden])){padding-bottom:88px}
 <div id="rail" aria-label="滚动唱片带"><div id="film"></div></div></section><header id="top"><strong>每日推荐</strong><nav><a class="galleryLink" href="#gallery">封面长廊</a><a href="#archive">唱片档案 </a></nav></header>
 <main><div class="tabs" role="group" aria-label="推荐时段"><button data-slot="all" aria-pressed="true"><small>ALL</small>全部</button><button data-slot="piano" aria-pressed="false"><small>08:00</small>晨间钢琴</button><button data-slot="chamber" aria-pressed="false"><small>14:00</small>午后室内乐</button><button data-slot="symphony" aria-pressed="false"><small>19:00</small>夜晚交响曲</button></div><div id="empty" role="status"></div><section id="feature">正在打开唱片档案…</section><section id="archive"><div class="row"><h2>唱片档案<small id="count"></small></h2><input type="search" id="q" aria-label="搜索唱片" placeholder="搜索作品、作曲家或演奏者"></div><div id="grid"></div></section></main>
 <footer><span>林振罡的每日乐章　·　每日三荐</span><a href="#top">回到推荐 </a></footer>
-<aside id="player" hidden aria-label="Apple Music 站内播放器">
-<div class="toolbar"><button id="fold" aria-expanded="true" aria-controls="inside"><img alt=""><span></span><small>收起</small></button><button id="stopMusic" aria-label="停止并关闭播放器">×</button></div>
-<div id="inside"><div id="frameBox"></div><div class="links"><a id="nativeOpen">打开客户端</a><a id="webOpen" target="_blank" rel="noopener">打开网页版</a></div><p>若只能试听，请在 Apple Music 网页端登录订阅账号。网页与电脑客户端的登录状态可能不同。</p></div></aside>
+
 <dialog id="detail"><button id="close" aria-label="关闭">×</button><article></article></dialog>
 <script>
 const $=s=>document.querySelector(s),dlg=$('dialog'),q=$('#q'),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -129,45 +115,14 @@ q.value='';feature()
 })
 function cover(a){return '<img loading="lazy" alt="'+a.composer+' · '+a.title+'" src="'+(/^https:\/\//.test(a.cover)?a.cover:'')+'">'}
 const albumPaths={"693453964":"debussy-faur%C3%A9-ravel-string-quartets","968873111":"tchaikovsky-symphonies-nos-4-5-6-path%C3%A9tique","1452239314":"mahler-symphonie-no-4-berg-7-fr%C3%BChe-lieder","1452512388":"bruckner-symphony-no-7","1452521638":"brahms-symphony-no-3","1628373574":"bruckner-symphony-no-5-in-b-flat-major-wab-105-phantastische","1748080617":"sibelius-symphony-no-7-in-c-major-op-105-ep","1775298064":"tchaikovsky-symphony-no-1","1779059876":"ravel-the-complete-solo-piano-works","1781886587":"mahler-symphony-no-7-live","1883022444":"mahler-symphony-no-5"}
-const player=$('#player'),box=$('#frameBox')
+
 function pathFor(a){return '/cn/album/'+(albumPaths[a.id]||'album')+'/'+a.id}
 function nativeFor(a){
  const scheme=/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)?'https':'musics'
  return scheme+'://music.apple.com'+pathFor(a)
 }
-function play(a){return '<a class="listen" href="'+nativeFor(a)+'">打开客户端</a><button type="button" data-embed="'+a.id+'">站内播放</button>'}
-function fold(on){
- player.classList.toggle('folded',on)
- $('#fold small').textContent=on?'展开':'收起'
- $('#fold').setAttribute('aria-expanded',String(!on))
- $('#inside').inert=on
-}
-function openPlayer(a){
- if(!a)return
- if(dlg.open)dlg.close()
- pause()
- if(player.dataset.album!==a.id){
-  const frame=document.createElement('iframe')
-  frame.title='Apple Music · '+a.title
-  frame.allow='autoplay; encrypted-media; fullscreen; clipboard-write'
-  frame.src='https://embed.music.apple.com'+pathFor(a)+'?theme=dark'
-  $('#nativeOpen').href=nativeFor(a)
-  $('#webOpen').href='https://music.apple.com'+pathFor(a)
-  $('#fold span').innerHTML=a.composer+' · '+a.title
-  $('#fold img').src=/^https:\/\//.test(a.cover)?a.cover:''
-  player.dataset.album=a.id
-  box.replaceChildren(frame)
- }
- player.hidden=false;fold(false);$('#fold').focus({preventScroll:true})
-}
-$('#fold').onclick=()=>fold(!player.classList.contains('folded'))
-$('#stopMusic').onclick=()=>{box.replaceChildren();delete player.dataset.album;player.hidden=true}
-document.addEventListener('click',e=>{
- const b=e.target.closest('[data-embed]')
- if(b)openPlayer(albums.find(a=>a.id===b.dataset.embed))
- if(e.target.closest('.listen,#nativeOpen')){pause();if(!player.hidden&&e.target.closest('.listen'))fold(true)}
-})
-
+function play(a){return '<a class="listen" href="'+nativeFor(a)+'">打开客户端</a>'}
+document.addEventListener('click',e=>{if(e.target.closest('.listen'))pause()})
 function show(a){scheduleStop();$('article').innerHTML='<div class="row">'+cover(a)+'<div><small>'+a.date+' · '+nameOf(a)+' · '+a.label+' '+a.year+'</small><h2>'+a.composer+'<br>'+a.title+'</h2><div class="sub">'+a.conductor+' · '+a.orchestra+'</div></div></div><em>'+a.work+'</em><p>'+a.intro+'</p><h3>'+a.heading+'</h3><p>'+a.note+'</p><p>'+a.extra+'</p><div class="picks">'+play(a)+'</div>';dlg.showModal();dlg.scrollTop=0}
 
 const gallery=$('#gallery'),rack=$('#rack'),cycle=$('#cycle'),reduced=matchMedia('(prefers-reduced-motion: reduce)')
