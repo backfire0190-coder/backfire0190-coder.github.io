@@ -1,6 +1,23 @@
 [
   {
     "date": "2026-12-30",
+    "category": "chamber",
+    "id": "693453964",
+    "year": "2008",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/d1/be/f3d1bec4-0371-f66f-2776-ab821aa23daa/5099951904555_1425x1425_300dpi.jpg/600x600bb.jpg",
+    "composer": "德彪西",
+    "title": "G 小调弦乐四重奏",
+    "work": "Claude Debussy · String Quartet in G Minor, Op. 10",
+    "conductor": "艾班弦乐四重奏（Quatuor Ébène）",
+    "orchestra": "弦乐四重奏",
+    "label": "Warner Classics / Erato",
+    "intro": "午后留二十六分钟听德彪西。第一乐章开场，四个人一起郑重说出一句话。到了第二乐章，中提琴把它换了个节奏，周围响起一串拨弦，语气忽然变得俏皮。",
+    "heading": "四下拨弦之后，谁接了话？",
+    "note": "艾班把第二乐章拉到四分零一秒，比一些早期录音更从容。这个速度让人有余裕在两种声音间切换，既能听到拨弦的脆响，也能跟住中提琴一弓连起来的线条。",
+    "extra": "先记住第一乐章开头那句的轮廓。第二乐章开头，数过四下拨弦和弦，再听中提琴低音区的短句。等它反复出现时，试着只跟着周围的拨弦打拍子，看看重音会把你的注意力带向哪里。"
+  },
+  {
+    "date": "2026-12-30",
     "category": "piano",
     "id": "1779059876",
     "year": "2025",
