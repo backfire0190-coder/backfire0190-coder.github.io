@@ -1,6 +1,23 @@
 [
   {
     "date": "2026-12-30",
+    "category": "symphony",
+    "id": "1781886587",
+    "year": "2025",
+    "cover": "https://www.brso.de/wp-content/uploads/sites/2/4035719002256-frontcover-physical-and-digital-web.jpg",
+    "composer": "马勒",
+    "title": "E 小调第七交响曲《夜之歌》",
+    "work": "Gustav Mahler · Symphony No. 7 in E Minor",
+    "conductor": "西蒙·拉特尔",
+    "orchestra": "巴伐利亚广播交响乐团",
+    "label": "BR-Klassik",
+    "intro": "马勒把两首夜曲放在谐谑曲两侧。第一首里，远近的圆号彼此呼应。等到第二首，吉他和曼陀林已经近在耳边。隔着一场怪诞的舞会，夜色也换了模样。",
+    "heading": "同样是滑音，怎么就换了语气？",
+    "note": "拉特尔这次在慕尼黑指挥，五个乐章都比他早年与伯明翰市立交响乐团的现场录音更快。听第三乐章的弦乐滑音，音高一溜，舞步仿佛踩歪了。到了第四乐章，弦乐把两个音温柔地连起来，滑音又有了缠绵的意味。",
+    "extra": "终乐章一开场，定音鼓就把气氛点燃了。仔细听紧接着的小号，拉特尔让它们先收着吹。等到后来小号放开音量，回头想想开场那阵喧闹，才发现当时还留了多少余地。"
+  },
+  {
+    "date": "2026-12-30",
     "category": "chamber",
     "id": "693453964",
     "year": "2008",
