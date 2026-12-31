@@ -1,6 +1,23 @@
 [
   {
     "date": "2026-12-31",
+    "category": "chamber",
+    "id": "271661297",
+    "year": "2000",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/05/41/5c/mzi.bvsyudud.jpg/600x600bb.jpg",
+    "composer": "舒伯特",
+    "title": "降 E 大调第二钢琴三重奏，D 929",
+    "work": "Franz Schubert · Piano Trio No. 2 in E-Flat Major, Op. 100, D 929",
+    "conductor": "流浪者三重奏（Trio Wanderer）",
+    "orchestra": "钢琴、小提琴与大提琴",
+    "label": "harmonia mundi",
+    "intro": "年末的午后，留四十二分钟听舒伯特讲完一段往事。第二乐章里，那支带着行进步伐的歌渐渐远去。等到终乐章快要结束，它又回来了，这回却唱进了大调。",
+    "heading": "那支歌回来时，步子还一样吗？",
+    "note": "流浪者三重奏把行板中段的情绪推得很高。最耐听的是钢琴家樊尚·科克的应答。即使两件弦乐器的声音已经涨满，他仍紧跟着弦乐的语气调整轻重。循着琴键上的重音听，能听出三个人怎样一起换气。",
+    "extra": "第二乐章开头，先记住钢琴一下一下的脚步声，再听上方绵长的旋律。到了终乐章，试着在轻快的节奏里认出这支歌。舒伯特把最后一次重逢留到尾声前，调性转亮的一刻，熟悉的旋律忽然有了庆典的气息。"
+  },
+  {
+    "date": "2026-12-31",
     "category": "piano",
     "id": "1016523593",
     "year": "1982",
