@@ -1,6 +1,23 @@
 [
   {
     "date": "2026-12-31",
+    "category": "symphony",
+    "id": "1606951691",
+    "year": "2022",
+    "cover": "https://images.universal-music.de/img/assets/548/548175/4/2048/klaus-makela-sibelius-cover.jpg",
+    "composer": "西贝柳斯",
+    "title": "降 E 大调第五交响曲，Op. 82",
+    "work": "Jean Sibelius · Symphony No. 5 in E-flat Major, Op. 82",
+    "conductor": "克劳斯·麦凯莱",
+    "orchestra": "奥斯陆爱乐乐团",
+    "label": "Decca Classics",
+    "intro": "把年末的最后半小时多一点留给西贝柳斯。先听长笛与弦乐轻声交谈，再听圆号展开双翼。等到全曲只剩下六个和弦，连和弦之间的寂静也让人忍不住数起拍子。",
+    "heading": "长笛唱到哪里，弦乐接过了话？",
+    "note": "麦凯莱给第二乐章留了九分四十二秒，比万斯凯指挥明尼苏达管弦乐团的录音长了一分零五秒。听开头的长笛和弦乐拨奏，试着把短促的拨弦也哼进旋律里，就能感到这段从容的行板一直在往前走。",
+    "extra": "从全集第十六轨开始，连续听三轨。终乐章里，圆号先吹出宽广的天鹅主题。等木管在上方唱起另一条旋律，试着跟住圆号，听它怎样从主角变成托住木管的低声部。"
+  },
+  {
+    "date": "2026-12-31",
     "category": "chamber",
     "id": "271661297",
     "year": "2000",
