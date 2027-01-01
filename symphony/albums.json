@@ -1,6 +1,23 @@
 [
   {
     "date": "2027-01-01",
+    "category": "symphony",
+    "id": "1452133985",
+    "year": "1989",
+    "cover": "https://images.universal-music.de/img/assets/101/101220/4/2048/mahler-symphony-no1-in-d-the-titan-0028942730328.jpg",
+    "composer": "马勒",
+    "title": "D 大调第一交响曲《巨人》",
+    "work": "Gustav Mahler · Symphony No. 1 in D Major “Titan”",
+    "conductor": "伦纳德·伯恩斯坦",
+    "orchestra": "阿姆斯特丹皇家音乐厅管弦乐团",
+    "label": "Deutsche Grammophon",
+    "intro": "新年的第一晚，听马勒写一个清晨。弦乐在高低不同的八度上拉着同一个音，单簧管学起了布谷鸟。等大提琴唱出那首田野里的歌，才发现鸟鸣早已唱过它的开头。",
+    "heading": "长笛和双簧管接话时，脚步慢了多少？",
+    "note": "第一乐章第九十八至九十九小节，马勒要长笛和双簧管吹得富有表情。伯恩斯坦早年在纽约录音时，让这句明显慢下来。在阿姆斯特丹，他只稍稍放宽速度，几乎听不出步子有变。",
+    "extra": "大提琴奏出《今晨我走过田野》时，跟着旋律轻轻打拍子，听木管接话后还能不能照原样打下去。到了终乐章，伯恩斯坦才把铜管的号角声拉得格外宽广，每一句都像在郑重宣告。"
+  },
+  {
+    "date": "2027-01-01",
     "category": "chamber",
     "id": "1497717383",
     "year": "2009",
