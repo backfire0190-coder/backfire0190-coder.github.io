@@ -1,5 +1,22 @@
 [
   {
+    "date": "2027-01-02",
+    "category": "piano",
+    "id": "1710683496",
+    "year": "2007",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/37/71/bd/3771bdbb-1863-554a-9c8c-09bb1a1fbe3e/23UMGIM97154.rgb.jpg/600x600bb.jpg",
+    "composer": "海顿",
+    "title": "降 E 大调第 62 号钢琴奏鸣曲，Hob. XVI:52",
+    "work": "Joseph Haydn · Piano Sonata No. 62 in E-Flat Major, Hob. XVI:52",
+    "conductor": "马克-安德烈·阿姆兰",
+    "orchestra": "钢琴独奏",
+    "label": "Hyperion",
+    "intro": "周六早晨留二十分钟，听海顿怎样让耳朵猜错两次。第一乐章半途忽然闯进一个陌生的调，到了慢乐章，竟在那里安下家来。等听惯了，终乐章又把人领回原处。",
+    "heading": "同一个 G，低音一来就变了意思",
+    "note": "阿姆兰弹海顿的幽默感，妙在不特意停下来等人发笑。快板的触键轻巧利落，慢板则把装饰音安放在一口气唱出的长句里。听他怎样收住句尾的余响，再让终乐章的同音反复轻轻跳出来。",
+    "extra": "慢板在 E 大调结束。终乐章开头，单独几个 G 音很容易让人以为接下来要转入 E 小调。第二小节，低声部一个长音托住上方的短音，降 E 大调才露了面。再听一次，试试能不能在低音出现之前就听出归途。"
+  },
+  {
     "date": "2027-01-01",
     "category": "symphony",
     "id": "1452133985",
