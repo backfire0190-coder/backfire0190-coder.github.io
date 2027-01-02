@@ -1,6 +1,23 @@
 [
   {
     "date": "2027-01-02",
+    "category": "chamber",
+    "id": "1724250180",
+    "year": "2003",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/6c/c5/d66cc5a8-30c2-e53a-fd08-db7deb46459f/7318599912639.png/600x600cc.jpg",
+    "composer": "莫扎特",
+    "title": "A 大调单簧管五重奏，K. 581",
+    "work": "Wolfgang Amadeus Mozart · Clarinet Quintet in A Major, K. 581",
+    "conductor": "马丁·弗雷斯特（Martin Fröst）",
+    "orchestra": "单簧管与 Vertavo 弦乐四重奏团",
+    "label": "BIS",
+    "intro": "周六午后，留半个多小时给莫扎特。单簧管刚在慢乐章里和第一小提琴唱完一段二重唱，到了小步舞曲，竟有一整段悄悄退席。再回来时，连舞步都换了。",
+    "heading": "少了一个人，舞步怎么变了？",
+    "note": "弗雷斯特吹得最轻的几句尤其耐听。第二乐章里，四件弦乐器都加了弱音器。留意单簧管在句尾怎样把声音收细，等第一小提琴接过话头，弓弦的细微摩擦才让人察觉旋律已经换了音色。",
+    "extra": "第三乐章有两个中段。第一个转入 A 小调，单簧管完全休息，只剩四件弦乐器。等小步舞曲回来，再听第二个中段，单簧管领着大家跳起乡村舞。试着始终打着三拍子，听同样的三拍怎样换了一副身段。"
+  },
+  {
+    "date": "2027-01-02",
     "category": "piano",
     "id": "1710683496",
     "year": "2007",
