@@ -1,6 +1,23 @@
 [
   {
     "date": "2027-01-02",
+    "category": "symphony",
+    "id": "1687686083",
+    "year": "2023",
+    "cover": "https://images.universal-music.de/img/assets/572/572890/4/2048/yannick-nezet-seguin-rachmaninoff-symphonies-2-3-isle-of-the-dead.jpg",
+    "composer": "拉赫玛尼诺夫",
+    "title": "E 小调第二交响曲，Op. 27",
+    "work": "Sergei Rachmaninoff · Symphony No. 2 in E Minor, Op. 27",
+    "conductor": "雅尼克·涅杰-瑟贡",
+    "orchestra": "费城管弦乐团",
+    "label": "Deutsche Grammophon",
+    "intro": "周六晚上，留一小时听拉赫玛尼诺夫。第三乐章里，单簧管独奏像一口气唱完的长句。等它退到幕后，另两支木管只用一个短短的音型，就把乐队引向高潮。",
+    "heading": "谁在弦乐涌起之前推了一把？",
+    "note": "涅杰-瑟贡把第三乐章展开到十六分十二秒，比扬松斯指挥英国爱乐乐团的录音长约三分钟。留意费城弦乐如何顺着旋律时而放宽、时而向前，偶尔用一点滑音把相邻的音连起来。",
+    "extra": "全曲占专辑前六轨，第一乐章分为三轨。听到第五轨的柔板，先跟着单簧管走。临近高潮时，把注意力转到英国管和双簧管上，听同一句摇摆的短音型如何在一暗一亮两种音色间来回交替。"
+  },
+  {
+    "date": "2027-01-02",
     "category": "chamber",
     "id": "1724250180",
     "year": "2003",
